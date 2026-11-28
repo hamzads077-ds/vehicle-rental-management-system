@@ -62,7 +62,7 @@ vehicle-rental-management-system/
 
 ### Phase 2: MySQL Workbench
 1. Open **MySQL Workbench** and connect to your local MySQL server.
-2. Open and execute **`vehicle_rental.sql`** to create the `vehicle_rental` database along with all tables, primary/foreign keys, `UNIQUE`, `CHECK`, and `DEFAULT` constraints.
+2. Open and execute **`vehicle_rental.sql`** to create the `vehicle_rental` database along with all tables, primary/foreign keys, `UNIQUE`, and `DEFAULT` constraints.
 3. Open and execute **`Insert_data.sql`** to populate all five tables with sample records.
 
 
